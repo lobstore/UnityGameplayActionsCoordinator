@@ -1,0 +1,24 @@
+{
+  "name": "com.logiygames.systems-coordinator",
+  "version": "1.0.0",
+  "displayName": "LOGIYGames Action Coordinator",
+  "description": "A lightweight ScriptableObject-driven system for coordinating action compatibility and temporary actor restrictions.",
+  "unity": "2021.3",
+  "keywords": [
+    "actions",
+    "gameplay",
+    "state",
+    "coordination",
+    "restrictions"
+  ],
+  "author": {
+    "name": "LOGIYGames"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "A minimal MonoBehaviour example that acquires and disposes an action lease.",
+      "path": "Samples~/BasicIntegration"
+    }
+  ]
+}

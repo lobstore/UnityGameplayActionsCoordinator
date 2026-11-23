@@ -1,0 +1,14 @@
+{
+  "name": "LOGIYGames.Core.Gameplay.Restrictions",
+  "rootNamespace": "LOGIYGames.Core.Gameplay.Restrictions",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

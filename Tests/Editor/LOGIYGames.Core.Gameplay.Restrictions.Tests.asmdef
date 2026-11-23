@@ -1,0 +1,23 @@
+{
+  "name": "LOGIYGames.Core.Gameplay.Restrictions.Tests",
+  "rootNamespace": "LOGIYGames.Core.Gameplay.Restrictions.Tests",
+  "references": [
+    "LOGIYGames.Core.Gameplay.Restrictions"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
